@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <title><%= @page_title ? "#{@page_title} · HomeCare" : "HomeCare" %></title>
+  <link rel="stylesheet" href="/css/app.css">
+</head>
+<body class="text-center">
+<%= erb :head %>
+<%= yield %>
+<%= erb :price %>
+<%= erb :trial %>
+<%= erb :contact %>
+<%= erb :footer %>
+</body>
+</html>
