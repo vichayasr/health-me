@@ -1,0 +1,18 @@
+{
+  "name": "testdaisy",
+  "version": "1.0.0",
+  "description": "Sinatra application with Tailwind CSS and DaisyUI",
+  "scripts": {
+    "build": "tailwindcss -i public/css/input.css -o public/css/app.css",
+    "watch": "tailwindcss -i public/css/input.css -o public/css/app.css --watch"
+  },
+  "dependencies": {
+    "tailwindcss": "^4.1.12",
+    "daisyui": "^5.0.54"
+  },
+  "devDependencies": {
+    "@tailwindcss/aspect-ratio": "^0.4.2",
+    "@tailwindcss/forms": "^0.5.7",
+    "@tailwindcss/typography": "^0.5.10"
+  }
+}

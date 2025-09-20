@@ -1,18 +1,18 @@
 /node_modules/
 /config.ru
-#/Gemfile.lock
-#/Gemfile
+/Gemfile.lock
+/Gemfile
 
 .idea/
 
 # Dependencies
 node_modules/
 
-#tailwind.config.js
+tailwind.config.js
 
 
 
 # Build outputs
-/package.json
-/package-lock.json
+#/package.json
+#/package-lock.json
 
