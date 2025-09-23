@@ -1,7 +1,7 @@
 /node_modules/
-/config.ru
-/Gemfile.lock
-/Gemfile
+#/config.ru
+#/Gemfile.lock
+#/Gemfile
 
 .idea/
 
