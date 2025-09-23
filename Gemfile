@@ -1,0 +1,11 @@
+source 'https://rubygems.org'
+
+gem 'sinatra'
+gem 'rack'
+gem 'puma'
+gem 'webrick'
+gem 'sinatra-contrib'
+gem 'sprockets'
+gem 'sprockets-helpers'
+gem 'sassc'
+gem 'uglifier'
